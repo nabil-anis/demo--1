@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { NAV_LINKS } from '../constants';
 import { MenuIcon, XIcon } from './Icons';
@@ -21,7 +20,7 @@ const Header: React.FC = () => {
         <div className="flex items-center justify-between h-20">
           <div className="flex-shrink-0">
             <a href="#home" className="text-2xl font-bold text-white hover:text-accent transition-colors">
-              Your Name
+              Alex Doe
             </a>
           </div>
           <div className="hidden md:block">

@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { SOCIAL_LINKS } from '../constants';
 
@@ -15,7 +14,7 @@ const Footer: React.FC = () => {
           ))}
         </div>
         <p className="mt-8 text-center text-base text-muted">
-          &copy; {new Date().getFullYear()} Your Name. All rights reserved.
+          &copy; {new Date().getFullYear()} Alex Doe. All rights reserved.
         </p>
       </div>
     </footer>
