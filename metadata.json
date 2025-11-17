@@ -1,0 +1,5 @@
+{
+  "name": "React Developer Portfolio",
+  "description": "A modern, responsive, and visually appealing portfolio website for a senior React developer, built with React, TypeScript, and Tailwind CSS. It features sections for an introduction, about me, projects, and a Gemini API-powered contact form.",
+  "requestFramePermissions": []
+}
