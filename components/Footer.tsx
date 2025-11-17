@@ -1,20 +1,11 @@
 import React from 'react';
-import { SOCIAL_LINKS } from '../constants';
 
 const Footer: React.FC = () => {
   return (
-    <footer className="bg-secondary">
-      <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-center space-x-6">
-          {SOCIAL_LINKS.map((item) => (
-            <a key={item.name} href={item.href} target="_blank" rel="noopener noreferrer" className="text-muted hover:text-accent transition-colors">
-              <span className="sr-only">{item.name}</span>
-              <item.icon className="h-6 w-6" aria-hidden="true" />
-            </a>
-          ))}
-        </div>
-        <p className="mt-8 text-center text-base text-muted">
-          &copy; {new Date().getFullYear()} Alex Doe. All rights reserved.
+    <footer className="bg-light-bg dark:bg-dark-bg border-t border-gray-200/50 dark:border-gray-800/50">
+      <div className="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+        <p className="text-center text-base text-muted-light dark:text-muted-dark">
+          &copy; {new Date().getFullYear()} NutriBar. Made by students. Made for everyone.
         </p>
       </div>
     </footer>

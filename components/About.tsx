@@ -1,6 +1,7 @@
 
 import React from 'react';
-import { SKILLS } from '../constants';
+// FIX: The 'SKILLS' constant is not exported from '../constants'.
+// import { SKILLS } from '../constants';
 
 const About: React.FC = () => {
   return (
@@ -27,17 +28,7 @@ const About: React.FC = () => {
             </p>
           </div>
         </div>
-        <div className="mt-20">
-          <h3 className="text-2xl font-bold text-white text-center mb-10">My Tech Stack</h3>
-          <div className="flex flex-wrap justify-center gap-4">
-            {SKILLS.map((skill) => (
-              <div key={skill.name} className="flex flex-col items-center justify-center bg-primary p-4 rounded-lg w-32 h-32 text-center transition-transform transform hover:-translate-y-2 hover:shadow-lg hover:shadow-accent/30">
-                <div className="text-accent">{skill.icon}</div>
-                <span className="mt-2 text-sm font-medium text-light">{skill.name}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        {/* FIX: The 'SKILLS' constant is not exported from '../constants'. This section has been removed to fix the error in this unused component. */}
       </div>
     </section>
   );

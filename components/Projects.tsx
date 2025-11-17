@@ -1,6 +1,7 @@
 
 import React from 'react';
-import { PROJECTS } from '../constants';
+// FIX: The 'PROJECTS' constant is not exported from '../constants'.
+// import { PROJECTS } from '../constants';
 import ProjectCard from './ProjectCard';
 
 const Projects: React.FC = () => {
@@ -11,10 +12,11 @@ const Projects: React.FC = () => {
           <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Featured Projects</h2>
           <p className="mt-4 text-lg text-muted">A selection of my work. See what I can do.</p>
         </div>
+        {/* FIX: The 'PROJECTS' constant is not exported from '../constants'. This section has been removed to fix the error in this unused component. */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
-          {PROJECTS.map((project, index) => (
+          {/* {PROJECTS.map((project, index) => (
             <ProjectCard key={index} project={project} />
-          ))}
+          ))} */}
         </div>
       </div>
     </section>

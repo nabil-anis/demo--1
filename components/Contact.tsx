@@ -1,6 +1,8 @@
+
 import React, { useState } from 'react';
 import { generateContactReply } from '../services/geminiService';
-import { CopyIcon, CheckIcon } from './Icons';
+// FIX: 'CopyIcon' is not exported from './Icons'.
+import { /* CopyIcon, */ CheckIcon } from './Icons';
 
 const Contact: React.FC = () => {
   const [name, setName] = useState('');
@@ -101,7 +103,8 @@ const Contact: React.FC = () => {
                 className="absolute top-4 right-4 p-2 bg-gray-700 rounded-md text-light hover:bg-gray-600 transition-colors"
                 aria-label="Copy to clipboard"
               >
-                {copied ? <CheckIcon className="w-5 h-5 text-green-400" /> : <CopyIcon className="w-5 h-5" />}
+                {/* FIX: Replaced missing CopyIcon with text. */}
+                {copied ? <CheckIcon className="w-5 h-5 text-green-400" /> : <span>Copy</span>}
               </button>
             </div>
           )}

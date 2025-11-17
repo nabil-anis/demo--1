@@ -1,7 +1,19 @@
 
 import React from 'react';
-import type { Project } from '../types';
-import { ExternalLinkIcon, GithubIcon } from './Icons';
+// FIX: The 'Project' type is not exported from '../types'.
+// import type { Project } from '../types';
+// FIX: 'ExternalLinkIcon' and 'GithubIcon' are not exported from './Icons'.
+// import { ExternalLinkIcon, GithubIcon } from './Icons';
+
+// FIX: Defined 'Project' type locally to resolve import error for this unused component.
+interface Project {
+  title: string;
+  description: string;
+  imageUrl: string;
+  tags: string[];
+  liveUrl?: string;
+  sourceUrl?: string;
+}
 
 interface ProjectCardProps {
   project: Project;
@@ -29,13 +41,13 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         <div className="flex items-center space-x-4 mt-auto">
           {project.liveUrl && (
             <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="flex items-center text-light hover:text-accent transition-colors">
-              <ExternalLinkIcon className="w-5 h-5 mr-2" />
+              {/* FIX: Removed missing ExternalLinkIcon */}
               Live Demo
             </a>
           )}
           {project.sourceUrl && (
             <a href={project.sourceUrl} target="_blank" rel="noopener noreferrer" className="flex items-center text-light hover:text-accent transition-colors">
-              <GithubIcon className="w-5 h-5 mr-2" />
+              {/* FIX: Removed missing GithubIcon */}
               Source Code
             </a>
           )}
